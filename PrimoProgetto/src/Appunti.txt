@@ -1,0 +1,95 @@
+VARIABILI
+Si va dalla piu piccola alla piu grande, altrimenti ci sono valori errati!
+
+double > int e quindi si puo mettere un int in un double!
+
+Il cas funziona cosi
+int	z = (int= y);
+Ma non tutti gli interi di tipo INT sono rappresentabili in float:
+32 bit, 4 byte sia per float che per int!
+
+per codificare 
+2109876543 float y = x; Perchè la dimensione è inferiore a quello atteso:
+2.10987648E9 ... E9?! notazione scientifica (numero per 10 all x, trasformato senza 10 alla x)
+
+(8 bit usati per la grandezza del numero, che secondo notazione scientifica deve avere la , E I 23 BIT RESTANTI PER LE CIFRE,
+DUNQUE 12345678 ha 7 cifre che riempiono completamente, l'8 non rientra bene!)
+
+Quando si casta un numero float a int si PERDE IL DECIMALE!
+Se fosse stato il contrario tipo
+
+int z = (int)y = 2109876480 != AL RISULTATO PRECEDENTE.
+
+In ex00 vedi un esempio di come double perde VALORE se trasformato in INT
+
+SE VARIABILE È:
+1) Long = almeno un operando è long, non float o double
+2) Int = è float o double NO LONG
+4) double = almeno 1 double
+5) float = almeno 1 float
+3) Byte = INT, è il minimo valore (2 byte + 2 byte = 1 int)
+
+DIVISIONE:
+Diverso comportamento in base ai tipi di dati:
+Divisioni di float != di int
+5/4.0 = 1.25
+5/4 = 1;
+
+Char cifra = "6";
+int cifraint = cifra;
+è UGUALE A 54, infatti cifra - 48 = 6, questo è pk ASCII TABLE.
+
+IL Modulo %
+il resto di un numero, (ALGORITMO DI EUCLIDE).
+Utile negli scorrimenti dell'array/matrici
+
+Le parentesi hanno la precedenza
+le annotazioni abbreviate sono 
+
+++ 
+-- 
+/=
+%=
+*=
++=
+-=
+
+ecc...
++=
+-=
+
+ecc...
+
+x++ e ++x è diverso
+1) PRIMA SI INCREMENTA X: 
+		 2*(++x) con x = 5 => 2*6
+2) il contrario,infatti immmagine che avvenga dopo il punto 1 e quindi
+il contatore è aumentato a 6, 2*6+1 = 12+1? NO, perche viene dopo (x++, quindi
+x = 5; => a fine dell'istruzione sarà 7
+
+ORA PARLIAMO DI METODI
+Nome DATI PASSATI (return) TIPO DI DATO
+
+void nome(param) {} // NO RETURN
+tipo_Outp nome(param) {} //RETURN TIPO OUT
+
+Cosa accade quando uso return? => un valore restituito CHIAMANTE,colui che invoca il metodo.
+MA il return restituisce e TERMINA, è la fine della funzione/metodo!!
+
+PAG 24 INTEGRALE
+
+(b-a)/n b-a è l'intervallo della funzione e /n da le volte in cui è diviso
+in f c'è la funzione f 1+x quadro (1+x*x);
+h è base f è altezza del rettangolo, e la somma è il valore precedente.
+SOMMA DI E-SIMI rettangoli!
+----f(x) altezza
+	|
+	| = A UN RETTANGOLO!
+----| base 
+ (h) 
+x->x1
+
+PreCondizioni e PostCondizioni
+CONTRATTI TRA SVILUPPATORE E UTILIZZATORE!
+Pre => Tutto cio/il modo in cui va usato il metodo.
+LE REGOLE PER USARLO!
